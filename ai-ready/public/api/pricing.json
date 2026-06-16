@@ -1,0 +1,48 @@
+{
+  "currency": "USD",
+  "shippingNote": "Free shipping included on all orders",
+  "guarantee": "60-day money-back guarantee on all plans",
+  "plans": [
+    {
+      "id": "1-month",
+      "name": "1 Month Supply",
+      "capsules": 60,
+      "price": 69.00,
+      "originalPrice": 69.00,
+      "savings": 0,
+      "savingsPercent": 0,
+      "pricePerCapsule": 1.15,
+      "popular": false,
+      "bestValue": false,
+      "description": "60 capsules — 30-day supply at 2 capsules per day."
+    },
+    {
+      "id": "2-month",
+      "name": "2 Month Supply",
+      "capsules": 120,
+      "price": 124.20,
+      "originalPrice": 138.00,
+      "savings": 13.80,
+      "savingsPercent": 10,
+      "pricePerCapsule": 1.035,
+      "popular": false,
+      "bestValue": false,
+      "description": "120 capsules — 60-day supply. Save 10% vs single bottle."
+    },
+    {
+      "id": "3-month",
+      "name": "3 Month Supply",
+      "capsules": 180,
+      "price": 165.60,
+      "originalPrice": 207.00,
+      "savings": 41.40,
+      "savingsPercent": 20,
+      "pricePerCapsule": 0.92,
+      "popular": true,
+      "bestValue": true,
+      "description": "180 capsules — 90-day supply. Best value. Save 20% vs single bottle. Recommended for full results."
+    }
+  ],
+  "paymentMethods": ["Visa", "Amex", "Apple Pay", "Google Pay", "Stripe"],
+  "lastUpdated": "2026-04-24"
+}

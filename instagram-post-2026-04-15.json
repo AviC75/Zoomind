@@ -1,0 +1,54 @@
+{
+  "date": "2026-04-15",
+  "day_of_week": "Tuesday",
+  "content_pillar": "Education",
+  "posts": [
+    {
+      "platform": "instagram",
+      "format": "carousel",
+      "hook": "This is how adaptogens actually work (and why they're not magic)",
+      "caption": "This is how adaptogens actually work (and why they're not magic).\n\nAdaptogens aren't mystical herbs. They're plant compounds that help your body manage stress more efficiently — think of them like a volume control for your nervous system.\n\nYour body naturally produces stress hormones when you're overwhelmed. Adaptogens don't block that response — they help your nervous system recover faster after the spike.\n\nLess brain fog. Fewer attention-stealing anxieties. More capacity to focus on what actually matters to you.\n\nL-theanine, rhodiola, ashwagandha — these ingredients work by supporting your body's natural ability to stay calm and present. No stimulants. No forcing. Just support.\n\nYou'll want this later.",
+      "image_prompt": "Carousel slide showing adaptogens and brain illustration | Clean, educational wellness aesthetic | Soft botanical elements (rhodiola, ashwagandha leaves) with brain diagram | Calm blue and green palette | Text overlay: 'How Adaptogens Work' | Modern, informative, non-medical",
+      "hashtags": [
+        "#AdaptogensExplained",
+        "#NaturalFocus",
+        "#ADHDBrain",
+        "#MentalClarity",
+        "#FocusHacks",
+        "#NaturalWellness",
+        "#ADHDLife",
+        "#WellnessEducation",
+        "#MindfulSupport",
+        "#NaturalADHD"
+      ],
+      "scheduled_time": "2026-04-15T09:00:00Z",
+      "status": "pending_review",
+      "compliance_notes": "✅ Passed all compliance checks: No medical claims, safe language ('support', 'helps with'), natural CTA, no engagement bait, no sensitive targeting, no fake testimonials, hashtags relevant and rotated."
+    },
+    {
+      "platform": "facebook",
+      "format": "static",
+      "hook": "This is how adaptogens actually work (and why they're not magic)",
+      "caption": "This is how adaptogens actually work (and why they're not magic).\n\nIf you've heard the word \"adaptogen\" floating around wellness circles, you might think they're some kind of mystical herb. But here's what's actually happening:\n\nAdaptogens are plant compounds that help your body manage stress more efficiently. Think of them like a volume control for your nervous system — they don't block stress, they help your nervous system recover faster when you're overwhelmed.\n\nHere's why that matters for focus:\n\nWhen you're stressed, your body produces cortisol and adrenaline. These are useful in short bursts, but when they stay elevated, they hijack your attention. Adaptogens support your body's natural ability to bring those levels back down — which means less brain fog, fewer attention-stealing anxieties, and more mental capacity for what actually matters to you.\n\nL-theanine, rhodiola, ashwagandha — ingredients like these work by supporting calm, focused energy. No stimulants. No forcing. Just support.\n\nIf this resonates with you, save this for later or share it with someone who needs to understand how natural support for focus actually works.",
+      "image_prompt": "Adaptogens and wellness ingredients laid out | Bright, inviting flat-lay | Rhodiola, ashwagandha, L-theanine bottles/herbs shown naturally | Warm white and green background | Educational, trustworthy feel",
+      "hashtags": [
+        "#AdaptogensEducation",
+        "#NaturalFocus",
+        "#ADHDWellness"
+      ],
+      "scheduled_time": "2026-04-15T10:30:00Z",
+      "status": "pending_review",
+      "compliance_notes": "✅ Passed all compliance checks: Educational content, safe language, natural CTA, no medical claims."
+    }
+  ],
+  "workflow_summary": {
+    "step_1_hooks": "Generated 8 hook options — selected #1 for strongest curiosity gap + educational angle",
+    "step_2_format": "Carousel (Instagram - education with slides), Static (Facebook - narrative)",
+    "step_3_content": "Written with second-person language, lifestyle focus, approved CTAs",
+    "step_4_compliance": "All checks passed — ready for posting",
+    "step_5_json": "Both platform objects formatted and ready",
+    "step_6_scheduling": "Instagram @ 9:00 AM (peak engagement), Facebook @ 10:30 AM (FB optimal window)",
+    "step_7_send_status": "⚠️ Awaiting Lovable API credentials or manual posting via admin panel"
+  },
+  "next_steps": "To complete: POST to {{LOVABLE_API_BASE_URL}}/api/social-posts with Bearer token auth, OR manually paste captions into admin panel and generate images."
+}

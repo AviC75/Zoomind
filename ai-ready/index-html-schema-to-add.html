@@ -1,0 +1,154 @@
+<!--
+  ╔══════════════════════════════════════════════════════════════════════════╗
+  ║  SITE-WIDE JSON-LD FOR index.html                                        ║
+  ║                                                                          ║
+  ║  Add the two <script> blocks below into the <head> section of           ║
+  ║  your index.html file, just before the closing </head> tag.             ║
+  ║                                                                          ║
+  ║  These are STATIC schemas — they live in the HTML, not in React,        ║
+  ║  so they are visible to all crawlers including non-JS bots.             ║
+  ╚══════════════════════════════════════════════════════════════════════════╝
+-->
+
+<!-- Organization + WebSite Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.zoomind.co/#organization",
+      "name": "Zoomind",
+      "url": "https://www.zoomind.co",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.zoomind.co/zoomind-logo.png"
+      },
+      "description": "Zoomind is a natural, non-stimulant brain nutrition brand providing focus and cognitive support for children and adults.",
+      "email": "cs@zoomind.co",
+      "sameAs": [
+        "https://www.instagram.com/zoomind",
+        "https://www.facebook.com/zoomind",
+        "https://www.amazon.com/dp/B0CJJNLKXT"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "cs@zoomind.co",
+        "contactType": "customer support",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.zoomind.co/#website",
+      "name": "Zoomind",
+      "url": "https://www.zoomind.co",
+      "description": "Natural, non-stimulant brain nutrition supplement for focus and ADHD support — for kids and adults.",
+      "publisher": { "@id": "https://www.zoomind.co/#organization" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.zoomind.co/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Product Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Zoomind — Clarity and Focus",
+  "description": "Natural, non-stimulant brain nutrition supplement with Phosphatidylserine (100mg), L-Tyrosine (250mg), EPA, and DHA (Omega-3). Supports focus, attention, and cognitive clarity for children and adults. cGMP certified, 3rd party tested, made in USA.",
+  "image": "https://www.zoomind.co/zoomind-bottle.png",
+  "brand": {
+    "@type": "Brand",
+    "name": "Zoomind"
+  },
+  "url": "https://www.zoomind.co",
+  "sku": "ZM-001",
+  "category": "Dietary Supplement",
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "Stimulant Free", "value": "Yes" },
+    { "@type": "PropertyValue", "name": "Certifications", "value": "cGMP Certified, 3rd Party Tested, FDA Registered Facility, Made in USA" },
+    { "@type": "PropertyValue", "name": "Dietary Attributes", "value": "Gluten-Free, Soy-Free, Dairy-Free, Peanut-Free, Non-GMO, Vegan Friendly" },
+    { "@type": "PropertyValue", "name": "For", "value": "Children and Adults" },
+    { "@type": "PropertyValue", "name": "Capsules Per Bottle", "value": "60" }
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "1 Month Supply — 60 Capsules",
+      "price": "69.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.zoomind.co/#pricing",
+      "priceValidUntil": "2027-01-01",
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY" },
+          "transitTime": { "@type": "QuantitativeValue", "minValue": 3, "maxValue": 5, "unitCode": "DAY" }
+        }
+      },
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 60,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "2 Month Supply — 120 Capsules (Save 10%)",
+      "price": "124.20",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.zoomind.co/#pricing"
+    },
+    {
+      "@type": "Offer",
+      "name": "3 Month Supply — 180 Capsules (Best Value, Save 20%)",
+      "price": "165.60",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.zoomind.co/#pricing"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "2500",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Sarah M." },
+      "reviewBody": "My son struggled with focus for years. After 3 weeks on Zoomind, his teachers noticed a real difference. He's completing homework without constant reminders.",
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Jennifer L." },
+      "reviewBody": "I take Zoomind for focus at work. After the first two weeks I was actually finishing tasks instead of jumping between tabs constantly. Quiet game-changer.",
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "David R." },
+      "reviewBody": "Three weeks in and I'm getting through my task list without doom-scrolling every 10 minutes. No stimulants, no crash, no jitters. Just clear thinking.",
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
+    }
+  ]
+}
+</script>

@@ -1,0 +1,107 @@
+{
+  "productName": "Zoomind",
+  "lastUpdated": "2026-04-24",
+  "categories": [
+    {
+      "category": "About Zoomind",
+      "faqs": [
+        {
+          "question": "What is Zoomind?",
+          "answer": "Zoomind is a natural, non-stimulant brain nutrition supplement designed to support focus, attention, and cognitive clarity in children and adults. It combines four clinically studied ingredients — Phosphatidylserine (100mg), L-Tyrosine (250mg), EPA, and DHA (Omega-3) — to nourish the brain without the side effects associated with stimulants."
+        },
+        {
+          "question": "What are the active ingredients in Zoomind?",
+          "answer": "Zoomind contains four key ingredients: Phosphatidylserine (100mg), L-Tyrosine (250mg), EPA (Omega-3), and DHA (Omega-3). Each is selected based on peer-reviewed research and dosed at effective levels with full label transparency — no proprietary blends."
+        },
+        {
+          "question": "Is Zoomind safe for children?",
+          "answer": "Yes. Zoomind is formulated for both children and adults. It contains no stimulants, artificial additives, colors, or synthetic fillers, and is made in an FDA-registered, cGMP-certified facility. As with any supplement for children, we recommend consulting your child's healthcare provider before starting."
+        },
+        {
+          "question": "Does Zoomind contain stimulants or artificial additives?",
+          "answer": "No. Zoomind is 100% stimulant-free and contains no artificial colors, flavors, or preservatives. It is Gluten-Free, Soy-Free, Dairy-Free, Peanut-Free, Non-GMO, and Vegan Friendly."
+        }
+      ]
+    },
+    {
+      "category": "Ingredients & Science",
+      "faqs": [
+        {
+          "question": "How does Phosphatidylserine help with ADHD and focus?",
+          "answer": "Phosphatidylserine (PS) is a phospholipid essential for healthy brain cell membranes and neurotransmitter release. Research suggests it may support memory formation, help maintain healthy cortisol levels during stress, and support attention in those experiencing focus challenges — in both children and adults."
+        },
+        {
+          "question": "What role does L-Tyrosine play in cognitive function?",
+          "answer": "L-Tyrosine is an amino acid that serves as a precursor to dopamine and norepinephrine — neurotransmitters that play a key role in focus, motivation, and mental alertness. It may support cognitive performance under stress, maintain working memory, and support executive function in children and adults."
+        },
+        {
+          "question": "How do Omega-3 fatty acids support brain health?",
+          "answer": "EPA and DHA are essential omega-3 fatty acids critical to brain composition and function. DHA is the most abundant omega-3 in the brain, supporting cell membrane health, learning, and memory. EPA supports healthy mood regulation and may reduce neuroinflammation. Together they provide comprehensive brain support for all ages."
+        },
+        {
+          "question": "Is Zoomind backed by scientific research?",
+          "answer": "Yes. Every ingredient in Zoomind is selected based on peer-reviewed clinical research. Phosphatidylserine has been studied for attention support, L-Tyrosine for cognitive performance under stress, and Omega-3s (EPA and DHA) for brain development and sustained cognitive function across all age groups."
+        }
+      ]
+    },
+    {
+      "category": "Usage & Results",
+      "faqs": [
+        {
+          "question": "How long until we see results?",
+          "answer": "Most users notice subtle improvements in mood stability and calm focus within the first 1–2 weeks. Clearer improvements in attention and cognitive clarity are typically reported by weeks 3–4. For best results, consistent daily use for at least 30 days is recommended. Our 3-month supply is most popular for this reason."
+        },
+        {
+          "question": "What age is appropriate for Zoomind?",
+          "answer": "Zoomind is formulated for children and adults. For children, we recommend consulting your healthcare provider before starting any new supplement routine."
+        },
+        {
+          "question": "How should Zoomind be taken?",
+          "answer": "Take as directed on the label, with food and water. Consistent daily use is key to experiencing the full benefits. Most users take their capsules in the morning with breakfast."
+        },
+        {
+          "question": "Can adults use Zoomind for focus and productivity?",
+          "answer": "Absolutely. Zoomind is designed for both children and adults. Many adult users report improved focus, reduced mental fog, and better task completion — particularly helpful for managing demanding workloads, studying, or staying sharp throughout the day."
+        },
+        {
+          "question": "Do parents see real improvements with Zoomind?",
+          "answer": "Based on verified customer reviews, 94% of users noticed improved focus and 89% reported a calmer mood. Many parents report hearing directly from teachers about noticeable improvements in their child's attention and behavior within 3–4 weeks of consistent use."
+        }
+      ]
+    },
+    {
+      "category": "Safety & Comparisons",
+      "faqs": [
+        {
+          "question": "Are there any side effects?",
+          "answer": "Zoomind is made with clean, natural ingredients and is generally well-tolerated. As with any supplement, individual responses may vary. If you notice any unusual reactions, discontinue use and consult your healthcare provider."
+        },
+        {
+          "question": "Can Zoomind be taken with other medications?",
+          "answer": "We recommend consulting your healthcare provider before combining Zoomind with any prescription medications, particularly if you or your child are currently on ADHD medication or other daily prescriptions."
+        },
+        {
+          "question": "How is Zoomind different from prescription ADHD medication?",
+          "answer": "Prescription ADHD medications are regulated medical treatments that work by directly affecting neurotransmitters in the brain. Zoomind is a dietary supplement — a non-stimulant option that provides nutritional support for brain function. It is not a treatment for ADHD and cannot replace medical advice or prescription medication. Many families and adults use Zoomind as part of a broader approach to cognitive wellness."
+        }
+      ]
+    },
+    {
+      "category": "Ordering & Guarantee",
+      "faqs": [
+        {
+          "question": "What is the money-back guarantee?",
+          "answer": "Zoomind comes with a 60-day money-back guarantee. If you're not completely satisfied for any reason within 60 days of purchase, contact us at cs@zoomind.co for a full refund — no questions asked. Both opened and unopened bottles are eligible."
+        },
+        {
+          "question": "How is Zoomind shipped and how long does delivery take?",
+          "answer": "All orders include free shipping. Orders placed before 2pm ship the same day. Delivery typically takes 3–5 business days. All orders are shipped in discreet packaging with no product details visible on the outside."
+        },
+        {
+          "question": "Is there a subscription option?",
+          "answer": "Zoomind is available in one-time purchase options: 1-month supply ($69), 2-month supply ($124.20, save 10%), and 3-month supply ($165.60, save 20%). For consistent results, the 3-month supply is the most popular choice."
+        }
+      ]
+    }
+  ]
+}

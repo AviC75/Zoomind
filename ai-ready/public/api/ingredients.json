@@ -1,0 +1,81 @@
+{
+  "productName": "Zoomind",
+  "formulaPhilosophy": "Every ingredient is selected based on peer-reviewed research and dosed at effective levels. No proprietary blends — full transparency in every capsule.",
+  "ingredients": [
+    {
+      "name": "Phosphatidylserine",
+      "abbreviation": "PS",
+      "dose": "100mg",
+      "type": "Phospholipid",
+      "molecularFormula": "C42H82NO10P",
+      "description": "A phospholipid that is a key component of brain cell membranes. Plays a crucial role in cell signaling and neurotransmitter release.",
+      "benefits": [
+        "Supports memory formation and recall in children and adults",
+        "Helps maintain healthy cortisol levels during stress",
+        "Clinically studied for attention and focus support",
+        "Supports cognitive performance under demanding conditions"
+      ],
+      "evidenceLevel": "Strong — multiple peer-reviewed clinical studies",
+      "safeFor": ["children", "adults"]
+    },
+    {
+      "name": "L-Tyrosine",
+      "abbreviation": "L-Tyr",
+      "dose": "250mg",
+      "type": "Amino Acid",
+      "molecularFormula": "C9H11NO3",
+      "description": "A non-essential amino acid that serves as a precursor to dopamine, norepinephrine, and epinephrine — neurotransmitters essential for focus, motivation, and mental alertness.",
+      "benefits": [
+        "Precursor to dopamine for improved motivation and reward signaling",
+        "Supports cognitive performance under stress and fatigue",
+        "Helps maintain mental clarity during demanding tasks",
+        "Shown to support working memory and executive function"
+      ],
+      "evidenceLevel": "Moderate to strong — well-studied in cognitive performance contexts",
+      "safeFor": ["children", "adults"]
+    },
+    {
+      "name": "EPA (Eicosapentaenoic Acid)",
+      "abbreviation": "EPA",
+      "dose": "Included in Omega-3 complex",
+      "type": "Omega-3 Fatty Acid",
+      "molecularFormula": "C20H30O2",
+      "description": "A powerful omega-3 fatty acid primarily known for its anti-inflammatory properties. Supports healthy brain cell membranes and optimal neurotransmitter function.",
+      "benefits": [
+        "Reduces neuroinflammation for clearer cognitive function",
+        "Supports healthy mood regulation and emotional balance",
+        "Works synergistically with DHA for comprehensive brain support",
+        "Beneficial for focus in both children with ADHD and adults"
+      ],
+      "evidenceLevel": "Strong — extensive research in brain health and mood",
+      "safeFor": ["children", "adults"]
+    },
+    {
+      "name": "DHA (Docosahexaenoic Acid)",
+      "abbreviation": "DHA",
+      "dose": "Included in Omega-3 complex",
+      "type": "Omega-3 Fatty Acid",
+      "molecularFormula": "C22H32O2",
+      "description": "The most abundant omega-3 fatty acid in the brain, making up about 30% of the brain's gray matter. Essential for brain development in children and sustained cognitive performance in adults.",
+      "benefits": [
+        "Primary structural component of brain cell membranes",
+        "Critical for brain development in children and adolescents",
+        "Supports learning, memory, and information processing speed",
+        "Helps adults maintain sharpness and mental agility"
+      ],
+      "evidenceLevel": "Very strong — foundational role in brain structure and function",
+      "safeFor": ["children", "adults"]
+    }
+  ],
+  "dietaryAttributes": {
+    "glutenFree": true,
+    "soyFree": true,
+    "dairyFree": true,
+    "peanutFree": true,
+    "nonGMO": true,
+    "vegan": true,
+    "stimulantFree": true,
+    "artificialAdditivesFree": true
+  },
+  "disclaimer": "These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease."
+}

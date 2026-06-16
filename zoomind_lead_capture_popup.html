@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zoomind — Lead Capture Popup</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:#f0ece4;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:0;gap:0}
+
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideUp{from{opacity:0;transform:translateY(28px) scale(0.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+
+/* ── Simulated site bg ── */
+.site-bg{position:fixed;inset:0;background:linear-gradient(135deg,#f7f3ec,#ede8df);z-index:0}
+.site-bg::before{content:'';position:absolute;top:8%;left:4%;width:320px;height:320px;background:radial-gradient(circle,rgba(138,169,99,.12),transparent 70%);border-radius:50%}
+.site-bg::after{content:'';position:absolute;bottom:12%;right:6%;width:220px;height:220px;background:radial-gradient(circle,rgba(210,170,80,.1),transparent 70%);border-radius:50%}
+
+/* ── Overlay ── */
+.overlay{position:fixed;inset:0;background:rgba(28,23,18,.6);backdrop-filter:blur(4px);z-index:10;display:flex;align-items:center;justify-content:center;padding:24px;animation:fadeIn .35s ease}
+
+/* ── Popup card ── */
+.popup{background:#1c1811;border-radius:20px;max-width:500px;width:100%;overflow:hidden;position:relative;animation:slideUp .45s cubic-bezier(.22,.68,0,1.2) both;box-shadow:0 32px 80px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.05)}
+
+.top-band{background:linear-gradient(90deg,#8aa963,#b5c97e,#d2aa50,#b5c97e,#8aa963);background-size:300% auto;animation:shimmer 4s linear infinite;height:4px}
+
+/* ── Header ── */
+.ph{padding:28px 32px 0}
+.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(138,169,99,.13);border:1px solid rgba(138,169,99,.28);color:#a8c878;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:100px;margin-bottom:16px}
+.dot{width:6px;height:6px;background:#8aa963;border-radius:50%;animation:pulse 2s ease-in-out infinite}
+.hl{font-family:'Fraunces',serif;font-size:27px;font-weight:700;line-height:1.22;color:#f5f0e8;margin-bottom:7px}
+.hl em{font-style:italic;color:#c8d89a}
+.sub{font-size:13px;color:rgba(245,240,232,.5);line-height:1.6;margin-bottom:22px;font-weight:300}
+
+.vpills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.pill{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:7px 12px;font-size:12px;color:rgba(245,240,232,.7)}
+.pill strong{color:#c8d89a;font-weight:600}
+
+/* ── Form ── */
+.pf{padding:0 32px 28px}
+.fg{display:flex;flex-direction:column;gap:9px;margin-bottom:12px}
+.fi{position:relative}
+.fi input{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:13px 15px 13px 42px;font-family:'DM Sans',sans-serif;font-size:14px;color:#f5f0e8;outline:none;transition:border-color .2s,background .2s}
+.fi input::placeholder{color:rgba(245,240,232,.28)}
+.fi input:focus{border-color:rgba(138,169,99,.5);background:rgba(255,255,255,.09)}
+.fic{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:rgba(245,240,232,.28);font-size:15px;pointer-events:none}
+
+.srow{display:grid;grid-template-columns:78px 1fr;gap:8px}
+.csel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:13px 8px;color:#f5f0e8;font-family:'DM Sans',sans-serif;font-size:13px;outline:none;cursor:pointer;text-align:center;transition:border-color .2s}
+.csel:focus{border-color:rgba(138,169,99,.5)}
+.snote{font-size:11px;color:rgba(245,240,232,.28);margin-top:3px;padding-left:2px}
+
+.ctabtn{width:100%;background:linear-gradient(135deg,#8aa963 0%,#b5c97e 50%,#9abb6d 100%);border:none;border-radius:13px;padding:15px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;color:#1a1710;cursor:pointer;margin-top:4px;transition:opacity .2s,transform .15s;position:relative;overflow:hidden;letter-spacing:.01em}
+.ctabtn::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent);background-size:200% auto;animation:shimmer 2.5s linear infinite}
+.ctabtn:hover{opacity:.91;transform:translateY(-1px)}
+.ctabtn:active{transform:translateY(0)}
+.bsub{display:block;font-size:10px;font-weight:400;opacity:.6;margin-top:2px}
+
+.trow{display:flex;justify-content:center;gap:18px;margin-top:14px}
+.ti{display:flex;align-items:center;gap:4px;font-size:11px;color:rgba(245,240,232,.28)}
+
+.dismiss{position:absolute;top:14px;right:14px;width:28px;height:28px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.07);border-radius:50%;color:rgba(245,240,232,.38);font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s;z-index:2}
+.dismiss:hover{background:rgba(255,255,255,.11);color:rgba(245,240,232,.8)}
+
+/* ── Success state ── */
+.suc{display:none;padding:44px 32px;text-align:center;flex-direction:column;align-items:center}
+.si{width:60px;height:60px;background:linear-gradient(135deg,#8aa963,#b5c97e);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;margin:0 auto 18px;animation:pulse 2s ease-in-out infinite}
+.st{font-family:'Fraunces',serif;font-size:24px;color:#f5f0e8;margin-bottom:9px}
+.ss{font-size:13px;color:rgba(245,240,232,.48);line-height:1.6;max-width:300px;margin:0 auto 20px}
+.sc{background:rgba(138,169,99,.14);border:1px dashed rgba(138,169,99,.38);border-radius:11px;padding:13px 26px;font-family:'Fraunces',serif;font-size:21px;color:#c8d89a;letter-spacing:.12em;margin-bottom:7px}
+.sn{font-size:11px;color:rgba(245,240,232,.28)}
+
+/* ── Annotations panel ── */
+.anns{background:#fff;border-radius:0 0 0 0;padding:24px 28px;max-width:500px;width:100%;box-shadow:0 4px 20px rgba(0,0,0,.07);position:relative;z-index:20;border-top:3px solid #1c1811}
+.anns h3{font-family:'Fraunces',serif;font-size:15px;color:#1a1710;margin-bottom:14px;font-weight:700}
+.ai{display:flex;gap:9px;margin-bottom:10px;align-items:flex-start}
+.an{width:21px;height:21px;background:#1a1710;color:#c8d89a;border-radius:50%;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.at{font-size:12.5px;color:#555;line-height:1.5}
+.at strong{color:#1a1710}
+</style>
+</head>
+<body>
+<div class="site-bg"></div>
+
+<!-- ── Popup ── -->
+<div class="overlay" id="overlay">
+  <div class="popup">
+    <div class="top-band"></div>
+    <button class="dismiss" onclick="document.getElementById('overlay').style.display='none'">✕</button>
+
+    <!-- Form state -->
+    <div id="fs">
+      <div class="ph">
+        <div class="badge"><span class="dot"></span> For you — before you go</div>
+        <h2 class="hl">Your brain isn't broken.<br><em>It just needs the right fuel.</em></h2>
+        <p class="sub">Join 4,200+ people supporting their focus naturally — and get a welcome gift.</p>
+        <div class="vpills">
+          <div class="pill">🎁 <strong>10% off</strong> your first order</div>
+          <div class="pill">📩 <strong>Weekly</strong> focus tips</div>
+          <div class="pill">🔔 <strong>SMS</strong> restock alerts</div>
+        </div>
+      </div>
+      <div class="pf">
+        <div class="fg">
+          <div class="fi">
+            <span class="fic">✉</span>
+            <input type="email" id="em" placeholder="Your email address">
+          </div>
+          <div>
+            <div class="srow">
+              <select class="csel">
+                <option>🇮🇱 +972</option>
+                <option>🇺🇸 +1</option>
+                <option>🇬🇧 +44</option>
+                <option>🇦🇺 +61</option>
+              </select>
+              <div class="fi">
+                <span class="fic">📱</span>
+                <input type="tel" placeholder="Phone (optional — SMS)">
+              </div>
+            </div>
+            <div class="snote">SMS = faster reminders. Max 2×/week. No spam, ever.</div>
+          </div>
+        </div>
+        <button class="ctabtn" onclick="go()">
+          Claim My 10% Off + Tips
+          <span class="bsub">Discount applied automatically at checkout</span>
+        </button>
+        <div class="trow">
+          <div class="ti">🔒 Private &amp; secure</div>
+          <div class="ti">✓ Unsubscribe anytime</div>
+          <div class="ti">🌿 Natural. No hype.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Success state -->
+    <div class="suc" id="su">
+      <div class="si">🌿</div>
+      <div class="st">You're in. Welcome.</div>
+      <p class="ss">Your 10% discount is on its way — it'll be pre-applied when you click through from the email.</p>
+      <div class="sc">ZOOMIND10</div>
+      <div class="sn">Check your inbox for your magic link → no copy-paste needed</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Annotations ── -->
+<div class="anns">
+  <h3>🧠 Why each element earns its place</h3>
+  <div class="ai"><div class="an">1</div><div class="at"><strong>Emotional hook headline</strong> — "Your brain isn't broken" disarms shame before asking for anything. Stops the exit reflex.</div></div>
+  <div class="ai"><div class="an">2</div><div class="at"><strong>Social proof micro-copy</strong> — "4,200+ people" builds trust without a testimonial or a medical claim.</div></div>
+  <div class="ai"><div class="an">3</div><div class="at"><strong>3 value pills</strong> — Discount + tips + SMS. Three reasons to hand over an email, not one.</div></div>
+  <div class="ai"><div class="an">4</div><div class="at"><strong>Optional phone field</strong> — SMS opt-in is soft, never forced. People who add it convert 2–3× better on follow-up.</div></div>
+  <div class="ai"><div class="an">5</div><div class="at"><strong>Auto-discount CTA</strong> — "Applied automatically at checkout" removes the #1 drop-off: forgetting the code.</div></div>
+  <div class="ai"><div class="an">6</div><div class="at"><strong>Trust trio at the bottom</strong> — Kills the three silent objections: privacy, commitment, and "is this legit?"</div></div>
+</div>
+
+<script>
+function go(){
+  var e=document.getElementById('em').value.trim();
+  if(!e||!e.includes('@')){
+    document.getElementById('em').style.borderColor='rgba(220,80,80,.6)';
+    document.getElementById('em').focus();
+    return;
+  }
+  document.getElementById('fs').style.display='none';
+  var s=document.getElementById('su');
+  s.style.display='flex';
+  s.style.flexDirection='column';
+}
+</script>
+</body>
+</html>

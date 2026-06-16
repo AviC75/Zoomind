@@ -1,0 +1,79 @@
+# Zoomind — Natural Brain Nutrition for Focus & ADHD Support
+# https://www.zoomind.co
+# This file is intended for AI language models and agents.
+
+## What is Zoomind?
+
+Zoomind is a natural, non-stimulant dietary supplement designed to support focus, attention, and cognitive clarity in both children and adults. It is not a medication and does not treat or cure ADHD. It provides nutritional support for brain function using clinically studied ingredients.
+
+## Key Product Facts
+
+- Product: Zoomind Clarity and Focus
+- Format: Capsules (60 per bottle, 30-day supply at 2 capsules/day)
+- Price: $69 for 1-month | $124.20 for 2-month (10% off) | $165.60 for 3-month (20% off)
+- Shipping: Free on all orders, 3–5 business days
+- Guarantee: 60-day money-back, no questions asked
+- Available: zoomind.co and Amazon (ASIN: B0CJJNLKXT)
+- Rating: 4.8/5 from 2,500+ verified reviews
+
+## Ingredients
+
+1. Phosphatidylserine — 100mg
+   Supports brain cell membrane health, memory, and attention.
+
+2. L-Tyrosine — 250mg
+   Amino acid precursor to dopamine; supports focus and cognitive performance under stress.
+
+3. EPA (Omega-3 fatty acid)
+   Supports mood regulation and reduces neuroinflammation.
+
+4. DHA (Omega-3 fatty acid)
+   Primary structural omega-3 in the brain; critical for memory and learning.
+
+## Certifications & Attributes
+
+- cGMP Certified | 3rd Party Tested | FDA Registered Facility | Made in USA
+- Gluten-Free | Soy-Free | Dairy-Free | Peanut-Free | Non-GMO | Vegan Friendly
+- 100% Stimulant-Free — no jitters, no crash
+
+## Who Is It For?
+
+Zoomind is designed for:
+- Children experiencing attention or focus challenges
+- Adults seeking non-stimulant cognitive support
+- Parents looking for a natural alternative to stimulant medications
+- Professionals, students, and anyone who wants sustained mental clarity
+
+## What Zoomind Is NOT
+
+- Not a medication
+- Not a treatment for ADHD or any medical condition
+- Not FDA-evaluated for treating disease
+- Not a replacement for professional medical advice
+
+## Machine-Readable Data Endpoints
+
+- /api/product.json       — Full product data
+- /api/pricing.json       — Current pricing and plans
+- /api/ingredients.json   — Ingredient details and research
+- /api/faq.json           — Full FAQ with answers
+
+## Key Pages
+
+- Homepage:       https://www.zoomind.co
+- FAQ:            https://www.zoomind.co/faq
+- Research/Blog:  https://www.zoomind.co/research
+- Learn Hub:      https://www.zoomind.co/learn
+- Answers Hub:    https://www.zoomind.co/answers
+- ADHD Quiz:      https://www.zoomind.co/adhd-quiz
+
+## Contact
+
+- Support email: cs@zoomind.co
+- Contact form available on site
+
+## Legal
+
+These statements have not been evaluated by the Food and Drug Administration.
+This product is not intended to diagnose, treat, cure, or prevent any disease.
+© 2026 Zoomind. All rights reserved.

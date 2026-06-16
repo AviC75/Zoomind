@@ -1,0 +1,51 @@
+{
+  "schema": "https://schema.org/Product",
+  "name": "Zoomind",
+  "brand": "Zoomind",
+  "description": "Zoomind is a natural, non-stimulant brain nutrition supplement designed to support focus, attention, and cognitive clarity in children and adults. Formulated with clinically studied ingredients: Phosphatidylserine, L-Tyrosine, EPA, and DHA (Omega-3).",
+  "tagline": "Clarity and Focus — for kids and adults, without stimulants.",
+  "url": "https://www.zoomind.co",
+  "image": "https://www.zoomind.co/zoomind-bottle.png",
+  "category": "Dietary Supplement / Brain Nutrition",
+  "for": ["children", "adults"],
+  "stimulantFree": true,
+  "servingSize": "2 capsules",
+  "capsulesPerBottle": 60,
+  "certifications": [
+    "cGMP Certified",
+    "3rd Party Tested",
+    "FDA Registered Facility",
+    "Made in USA"
+  ],
+  "dietaryAttributes": [
+    "Gluten Free",
+    "Soy Free",
+    "Dairy Free",
+    "Peanut Free",
+    "Non-GMO",
+    "Vegan Friendly"
+  ],
+  "keyBenefits": [
+    "Supports focus and sustained attention",
+    "Promotes calm, balanced mood",
+    "Supports memory and learning",
+    "Non-stimulant — no crash or jitters",
+    "Safe for daily use in children and adults"
+  ],
+  "timeToResults": "Most users notice improvements within 1–4 weeks of consistent daily use.",
+  "guarantee": "60-day money-back guarantee — full refund, no questions asked.",
+  "shipping": "Free shipping on all orders. Ships within 24 hours. Delivery in 3–5 business days.",
+  "rating": {
+    "value": 4.8,
+    "count": 2500,
+    "scale": 5
+  },
+  "stats": {
+    "noticeImprovedFocus": "94%",
+    "reportedCalmerMood": "89%",
+    "happyCustomers": "2500+"
+  },
+  "amazonASIN": "B0CJJNLKXT",
+  "contact": "cs@zoomind.co",
+  "disclaimer": "These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease."
+}
